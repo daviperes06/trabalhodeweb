@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Horas Atribuídas</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <div class="page-wrap">
+    <main class="card" role="main">
+      <header class="card-header">
+        <div>
+          <h1>Olá, Técnico</h1>
+          <div class="meta">Técnico - Consulta de Horas Extras Atribuídas</div>
+        </div>
+        <div class="meta">⤴</div>
+      </header>
+
+      <section class="card-body">
+        <nav class="nav-buttons" aria-label="Navegação">
+          <div class="pill">Horas Realizadas</div>
+          <div class="pill active">Horas Atribuídas</div>
+          <div class="pill">Calculadora de Horas</div>
+        </nav>
+
+        <div class="content">
+          <div class="select-obra">
+            <label class="cell-muted">Selecionar obra...</label>
+            <div style="flex:1;display:flex;align-items:center;gap:12px;">
+              <div class="pill" style="flex:1;min-width:260px;border-radius:14px;">Estrada da Ferrovia</div>
+              <div class="toolbar-right">
+                <span class="icon-filter">🔽</span>
+                <button class="export-btn">Exportar</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="table-wrap">
+            <table aria-label="Horas atribuídas">
+              <thead>
+                <tr>
+                  <th>DATA</th>
+                  <th>Obra</th>
+                  <th>Atribuições</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>05/10/2025</td>
+                  <td>Estrada da Ferrovia</td>
+                  <td>0h</td>
+                </tr>
+                <tr>
+                  <td>06/10/2025</td>
+                  <td>Estrada da Ferrovia</td>
+                  <td>2h05</td>
+                </tr>
+                <tr>
+                  <td>07/10/2025</td>
+                  <td>Estrada da Ferrovia</td>
+                  <td>0h</td>
+                </tr>
+                <tr>
+                  <td>08/10/2025</td>
+                  <td>Estrada da Ferrovia</td>
+                  <td>2h</td>
+                </tr>
+                <tr>
+                  <td>09/10/2025</td>
+                  <td>Estrada da Ferrovia</td>
+                  <td>3h</td>
+                </tr>
+                <tr>
+                  <td>10/10/2025</td>
+                  <td>Estrada da Ferrovia</td>
+                  <td>folga</td>
+                </tr>
+                <tr>
+                  <td>11/10/2025</td>
+                  <td>Estrada da Ferrovia</td>
+                  <td>0h</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <button class="help-btn" aria-label="Ajuda">ajuda</button>
+</body>
+</html>

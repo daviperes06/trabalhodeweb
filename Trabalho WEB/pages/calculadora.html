@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Calculadora de Horas</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <div class="page-wrap">
+    <main class="card" role="main">
+      <header class="card-header">
+        <div>
+          <h1>Olá, Técnico</h1>
+          <div class="meta">Técnico - Calculadora de Horas</div>
+        </div>
+        <div class="meta">⤴</div>
+      </header>
+
+      <section class="card-body">
+        <nav class="nav-buttons" aria-label="Navegação">
+          <div class="pill">Horas Realizadas</div>
+          <div class="pill">Horas Atribuídas</div>
+          <div class="pill active">Calculadora de Horas</div>
+        </nav>
+
+        <div class="content">
+          <p class="cell-muted">Selecione o período:</p>
+
+          <div class="calc-area">
+            <div class="calc-card">
+              <label class="cell-muted">De</label>
+              <input type="date" aria-label="Data início">
+              <div style="height:12px"></div>
+              <label class="cell-muted">Até</label>
+              <input type="date" aria-label="Data fim">
+            </div>
+
+            <div style="display:flex;align-items:center;">
+              <button class="calc-btn" aria-label="Calcular">Calcular</button>
+            </div>
+          </div>
+
+          <div style="height:18px"></div>
+
+          <div class="results">
+            <div class="result-box">
+              <div class="cell-muted">Total de horas extras</div>
+              <div class="result-value">22 horas</div>
+            </div>
+            <div style="width:1px;height:60px;background:rgba(255,255,255,0.12)"></div>
+            <div class="result-box">
+              <div class="cell-muted">Total a receber (R$)</div>
+              <div class="result-value">R$396,00</div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <button class="help-btn" aria-label="Ajuda">ajuda</button>
+</body>
+</html>
